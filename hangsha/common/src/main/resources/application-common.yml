@@ -72,7 +72,5 @@ spring:
       port: 6379
 
 oci:
-  vault:
-    secret-ids: "ocid1.vaultsecret.oc1.ap-chuncheon-1.amaaaaaat2m5lbqaf77fsikezk5n2xakqhaokn33iedgj7wv6pxqa4q23aea"
   storage:
     bucket: hangsha-asset
